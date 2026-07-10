@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('partials/head') %></head>
+<body>
+  <%- include('partials/header') %>
+
+  <section class="hero" style="padding-bottom: 24px;">
+    <div class="wrap">
+      <p class="eyebrow">КАТАЛОГ</p>
+      <h1 style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Барлық көліктер</h1>
+    </div>
+  </section>
+
+  <section class="section-divider" style="margin-top:0;">
+    <div class="wrap">
+      <div class="pill-row">
+        <a href="/cars" class="pill <%= !activeBrand ? 'active' : '' %>">Барлығы</a>
+        <% brands.forEach(b => { %>
+          <a href="/cars?brand=<%= b %>" class="pill <%= activeBrand === b ? 'active' : '' %>">
+            <%= b.charAt(0).toUpperCase() + b.slice(1) %>
+          </a>
+        <% }) %>
+      </div>
+
+      <% if (cars.length === 0) { %>
+        <div class="empty-state">Бұл маркада көлік әзірге жоқ.</div>
+      <% } else { %>
+        <div class="car-grid">
+          <% cars.forEach(car => { %>
+            <a href="/cars/<%= car.slug %>" class="car-card">
+              <div class="thumb"><img src="<%= car.image %>" alt="<%= car.title %>" loading="lazy" /></div>
+              <div class="body">
+                <span class="brand-tag"><%= car.brandLabel %></span>
+                <h3><%= car.model %></h3>
+                <div class="card-foot">
+                  <div class="plate">
+                    <span class="plate-kz">KZ</span>
+                    <span class="plate-value"><%= car.price.toLocaleString('ru-RU') %> ₸</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          <% }) %>
+        </div>
+      <% } %>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>

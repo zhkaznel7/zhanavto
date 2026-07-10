@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('partials/head') %></head>
+<body>
+  <%- include('partials/header') %>
+
+  <div class="auth-wrap">
+    <div class="auth-card form-light">
+      <p class="eyebrow" style="margin-bottom:8px;">ADMIN</p>
+      <h2>Кіру</h2>
+      <% if (error) { %><div class="alert"><%= error %></div><% } %>
+      <form method="POST" action="/login">
+        <div class="field">
+          <label for="username">Логин</label>
+          <input type="text" id="username" name="username" required autofocus />
+        </div>
+        <div class="field">
+          <label for="password">Құпия сөз</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit" class="btn" style="width:100%; justify-content:center;">Кіру</button>
+      </form>
+    </div>
+  </div>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

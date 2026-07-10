@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('../partials/head') %></head>
+<body class="admin-shell">
+  <div class="admin-topbar">
+    <div class="wrap">
+      <span>Zhana Avto — <strong style="color:#fff;">Admin</strong></span>
+      <nav style="display:flex; gap:20px; align-items:center;">
+        <a href="/admin">Тақта</a>
+        <a href="/admin/cars">Көліктер</a>
+        <a href="/" target="_blank">Сайтты көру</a>
+        <form action="/logout" method="POST" style="display:inline;">
+          <button type="submit" class="link-btn" style="color:rgba(255,255,255,0.8);">Шығу</button>
+        </form>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <div class="section-head">
+        <h1 style="font-size:1.8rem; margin:0;">Көліктерді басқару</h1>
+        <a href="/admin/cars/new" class="btn">+ Жаңа көлік қосу</a>
+      </div>
+
+      <table class="data-table">
+        <thead>
+          <tr><th>Марка</th><th>Модель</th><th>Баға</th><th></th></tr>
+        </thead>
+        <tbody>
+          <% cars.forEach(c => { %>
+            <tr>
+              <td><%= c.brandLabel %></td>
+              <td><%= c.model %></td>
+              <td><%= c.price.toLocaleString('ru-RU') %> ₸</td>
+              <td class="table-actions">
+                <a href="/cars/<%= c.slug %>" target="_blank" class="btn btn-outline btn-sm">Көру</a>
+                <a href="/admin/cars/<%= c.id %>/edit" class="btn btn-outline btn-sm">Өзгерту</a>
+                <form action="/admin/cars/<%= c.id %>?_method=DELETE" method="POST" onsubmit="return confirm('Көлікті жою керек пе?')">
+                  <button type="submit" class="btn btn-danger btn-sm">Жою</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <%- include('../partials/footer') %>
+</body>
+</html>

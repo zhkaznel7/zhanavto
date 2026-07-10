@@ -1,0 +1,1222 @@
+[
+  {
+    "id": 1,
+    "brand": "toyota",
+    "brandLabel": "Toyota",
+    "model": "Corolla",
+    "slug": "corolla",
+    "title": "Toyota Corolla",
+    "price": 12090000,
+    "year": "2025",
+    "bodyColor": "Blue",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/5c6a901248e1e914930a471e/1190x500/q90",
+    "equipment": "Comfort / Prestige / Executive / GR Sport",
+    "driveType": "Алдыңғы",
+    "transmission": "Вариатор (CVT)",
+    "power": "122–140 а.к",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Заманауи және ықшам стильдегі радиатор торы Corolla-ның сергек әрі динамикалық келбетін айқындайды.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5c6a901248e1e914930a471e/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED фаралар түнгі уақытта жақсы көрінуді қамтамасыз етіп, автокөлікке заманауи стиль береді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5c6a901148e1e914930a4714/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Жарықдиодты артқы шамдар қауіпсіздік пен көркем көріністі үйлестіреді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5c6a901148e1e914930a4718/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдайтын мультимедиа жүйесі сапарды жеңіл әрі қызықты етеді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5c6a901348e1e914930a472e/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жайлы әрі эргономикалық орындықтар ұзақ жолдарда да жайлылықты қамтамасыз етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5c6a901448e1e914930a473c/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5c6a901348e1e914930a4720/1190x500/q90",
+        "caption": "1.6 л немесе 1.8 л Бензин, 92–95 жанармай, CO2 – 100–130 г/км"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5c6a901548e1e914930a4740/1190x500/q90",
+        "caption": "BRIDGESTONE / TOYO"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5c6a901448e1e914930a473a/1190x500/q90",
+        "caption": "Гибрид нұсқаларында – тұрақты магнитті синхронды қозғалтқыш"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5c6a901448e1e914930a473e/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 9.5–10.5 сек\n          Максималды жылдамдық – 180–195 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "brand": "toyota",
+    "brandLabel": "Toyota",
+    "model": "Hilux",
+    "slug": "hilux",
+    "title": "Toyota Hilux",
+    "price": 22690000,
+    "year": "2025",
+    "bodyColor": "White",
+    "image": "https://scene7.toyota.eu/is/image/toyotaeurope/large7_tcm-3051-2017459?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+    "equipment": "Comfort / Prestige / Executive",
+    "driveType": "Толық жетек (4WD) / Артқы жетек (RWD)",
+    "transmission": "6 сатылы автомат / механика",
+    "power": "150–204 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Қатты және батыл көрініс беретін кең радиатор торы Hilux-тің жол талғамайтын сипаттамасын айқындайды.",
+        "img": "https://scene7.toyota.eu/is/image/toyotaeurope/large7_tcm-3051-2017459?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED технологиясымен жабдықталған қуатты фаралар қараңғыда және экстремалды жағдайларда жақсы көріну мүмкіндігін ұсынады.",
+        "img": "https://scene7.toyota.eu/is/image/toyotaeurope/large5_tcm-3051-2017446?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Жаңартылған артқы шамдар Hilux-тің заманауи әрі сенімді бейнесін толықтырады.",
+        "img": "https://scene7.toyota.eu/is/image/toyotaeurope/large4_tcm-3051-2017455?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауымен жабдықталған мультимедиа жүйесі — кез келген сапарды қызықты етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/55fbe5ea66726f719d470200/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Беріктік пен жайлылықты үйлестірген орындықтар, жүргізуші мен жолаушыларға толық қолайлы жағдай жасайды.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/55fbe5e866726f719d350200/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://scene7.toyota.eu/is/image/toyotaeurope/large6_tcm-3051-2017449?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+        "caption": "2.4 л немесе 2.8 л дизель, Common Rail, турбонаддув, EURO 5 / EURO 6 стандарттары\n          CO2 – шамамен 170–220 г/км"
+      },
+      {
+        "img": "https://scene7.toyota.eu/is/image/toyotaeurope/large2_tcm-3051-2017443?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+        "caption": "BRIDGESTONE / DUNLOP"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/55fbe5db66726f719d0c0200/1190x500/q90",
+        "caption": "Электр моторы жоқ (гибрид нұсқасы жоқ), тек іштен жанатын қозғалтқыш"
+      },
+      {
+        "img": "https://scene7.toyota.eu/is/image/toyotaeurope/intL1_tcm-3051-2017463?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+        "caption": "0–100 км/сағ – шамамен 11–12 сек \n          Максималды жылдамдық – 170–180 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "brand": "toyota",
+    "brandLabel": "Toyota",
+    "model": "Camry 80",
+    "slug": "camry",
+    "title": "Toyota Camry 80",
+    "price": 17399000,
+    "year": "2025",
+    "bodyColor": "Brown",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/66fce31af8f2440007a349de/1190x500/q90",
+    "equipment": "Luxe Safety / Prestige Safety / Executive /",
+    "driveType": "Алдыңғы",
+    "transmission": "8 сатылы автомат (8AT)",
+    "power": "249 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Toyota Camry-дің радиатор торы кең және хром элементтерімен сәнделген — заманауи және премиум келбет береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66fce31af8f2440007a349de/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED фаралар жоғары жарық тиімділігін қамтамасыз етіп, қауіпсіздікті арттырады және тартымды көрініс береді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66fce31bf8f2440007a349e2/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Күшейтілген жарықдиодты артқы шамдар жолда жақсы көрінуге және заманауи стильге үлес қосады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66fce31df8f2440007a349ee/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауы бар, Bluetooth және USB қосылымдары бар заманауи жүйе.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66fce31df8f2440007a349ec/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жылытылатын және электрлі реттелетін алдыңғы орындықтар, сапалы былғарымен қапталған, жайлылық пен стильді үйлестіреді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66fce31cf8f2440007a349ea/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66fce31cf8f2440007a349e6/1190x500/q90",
+        "caption": "2.5 л Бензин, 8-АБҚ. CO2 – 147 г/км"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66fce31bf8f2440007a349e4/1190x500/q90",
+        "caption": "Bridgestone / Michelin / Dunlop"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66fce31cf8f2440007a349ea/1190x500/q90",
+        "caption": "Тұрақты магнитті синхронды қозғалтқыш, 100 кВт"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66fce31cf8f2440007a349e8/1190x500/q90",
+        "caption": "180 км/сағ, 0–100 км/сағ – 7.2 сек"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "brand": "toyota",
+    "brandLabel": "Toyota",
+    "model": "Rav4",
+    "slug": "raf4",
+    "title": "Toyota Rav4",
+    "price": 18790000,
+    "year": "2025",
+    "bodyColor": "White",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/5d947e5c48e1e9210f17b764/1190x500/q90",
+    "equipment": "Luxe Safety / Prestige Safety / Executive /",
+    "driveType": "Алдыңғы",
+    "transmission": "Вариатор (CVT)",
+    "power": "199–222 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Жаңартылған агрессивті радиатор торы — кроссоверге тән күш пен заманауи стильді үйлестіреді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5d947e5c48e1e9210f17b764/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED технологиясымен жабдықталған жаңа буын фаралар түнгі жүргізуде жоғары көріну мен тартымды келбет сыйлайды.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5d947e5b48e1e9210f17b75e/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Үздіксіз жарық жолағы мен заманауи пішіні бар артқы шамдар RAV4-тің ерекше дизайнын толықтырады.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5d947e5c48e1e9210f17b762/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto жүйелерімен үйлесімді, онлайн сервистер мен Bluetooth қолдауымен толықтырылған.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5d947e5c48e1e9210f17b766/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Табиғи және эко-материалдардан жасалған жылыту және желдету функциялары бар орындықтар — ұзақ жолдарда жайлылық кепілі.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5d947e5e48e1e9210f17b772/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5d947e5b48e1e9210f17b75c/1190x500/q90",
+        "caption": "2.5 л Бензин, 8-АБҚ. CO2 – 147 г/км"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5d947e5b48e1e9210f17b760/1190x500/q90",
+        "caption": "BRIDGESTONE"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5d947e5d48e1e9210f17b76c/1190x500/q90",
+        "caption": "Тұрақты магнитті синхронды қозғалтқыш, 100 кВт"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5d947e5e48e1e9210f17b776/1190x500/q90",
+        "caption": "180 км/сағ, 0–100 км/сағ – 7.2 сек"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "brand": "kia",
+    "brandLabel": "Kia",
+    "model": "Sportage",
+    "slug": "sportage",
+    "title": "Kia Sportage",
+    "price": 15490000,
+    "year": "2025",
+    "bodyColor": "White",
+    "image": "https://strg2.nm.kz/neofiles/serve-image/6285e3375953c700078cf6f8/1190x500/q90",
+    "equipment": "Classic / Comfort / Luxe",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "180 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Kia Sportage-тің радиатор торы — батыл және заманауи дизайнымен ерекшеленеді, көлікке айрықша келбет береді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6285e3375953c700078cf6f8/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED технологиясымен жабдықталған фаралар — жоғары жарықтық пен стильді көріністі қамтамасыз етеді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6285e3475953c700078cf6fa/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Көлденең орналасқан артқы жарықдиодты шамдар көліктің заманауи және кең дизайнын толықтырады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6285e3795f7c8e000803432b/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Интуитивті басқару, Apple CarPlay және Android Auto жүйелерімен үйлесімді, заманауи функциялармен толықтырылған.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/6285e3505f7c8e0008034329/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жылытылатын және желдетілетін алдыңғы орындықтар ұзақ сапарларда да жайлылықты қамтамасыз етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/6285e3685953c700078cf706/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/Kia%20%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%84%D0%BE%D1%82%D0%BE/Sportage/098c6182-24e6-42fd-abd2-5c1febcef2a5.jpg",
+        "caption": "1.6 л T-GDI Бензин, 95–98 жанармай, CO2 – шамамен 130–160 г/км"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6285e33f5f7c8e0008034327/1190x500/q90",
+        "caption": "HANKOOK / MICHELIN / CONTINENTAL"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/6285e37a5f7c8e000803432d/1190x500/q90",
+        "caption": "Гибрид және Plug-in Hybrid нұсқаларында — тұрақты магнитті синхронды қозғалтқыш, 44–66 кВт аралығында"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/newsportage/comf1.png",
+        "caption": "0–100 км/сағ – шамамен 8.0–9.5 сек\n            Максималды жылдамдық – 190–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "brand": "kia",
+    "brandLabel": "Kia",
+    "model": "Ceed SW",
+    "slug": "ceedsw",
+    "title": "Kia Ceed SW",
+    "price": 11390000,
+    "year": "2025",
+    "bodyColor": "Orange",
+    "image": "https://strg2.nm.kz/neofiles/serve-image/62ea12771f436f0007f12a2f/1190x500/q90",
+    "equipment": "Classic / Comfort / Luxe",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "140 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Жаңартылған радиатор торы Kia Ceed SW-дің спорттық әрі заманауи стилін көрсетеді, аэродинамикаға оң әсер етеді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/62ea12771f436f0007f12a2f/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Күшті жарық түсіретін жарықдиодты (LED) фаралар түнгі уақытта жақсы көріну мен қауіпсіздікті қамтамасыз етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/62ea1270997dd1000750ad63/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Қайталанбас жарық дизайнына ие артқы LED шамдар көлікке стиль мен көрінгіштік береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/62ea12781f436f0007f12a33/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto жүйелерін қолдайды, Bluetooth арқылы құрылғыларды оңай байланыстыруға мүмкіндік береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/62ea12781f436f0007f12a31/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жайлылық пен эргономикаға бағытталған, жылыту жүйесімен жабдықталған орындықтар ұзақ жолда да жайлылықты қамтамасыз етеді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/62ea12771f436f0007f12a2f/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://doscaraktau.kia.com.kz/images/ceed_sw/gtline-01.webp",
+        "caption": "1.5 л немесе 1.6 л Бензин, 95–98 жанармай, CO2 – шамамен 120–145 г/км"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/images/ceed_sw/exterior-01.webp",
+        "caption": "KUMHO / MICHELIN"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/images/ceed_sw/media-01.webp",
+        "caption": "Гибрид нұсқаларында – 48V mild-hybrid жүйесі бар электрлік мотор көмекші ретінде"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/images/ceed_sw/comfort-01.webp",
+        "caption": "0–100 км/сағ – шамамен 8.5–10.0 сек\n            Максималды жылдамдық – 200–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "brand": "kia",
+    "brandLabel": "Kia",
+    "model": "K5",
+    "slug": "k5",
+    "title": "Kia K5",
+    "price": 13590000,
+    "year": "2025",
+    "bodyColor": "Blue",
+    "image": "https://strg2.nm.kz/neofiles/serve-image/66828a5fff41f10007a0391c/1190x500/q90",
+    "equipment": "Base (2.5GDI 8 AT 2 WD)",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "194 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Автомобильдің спорттық және заманауи стилін ерекшелейтін кеңейтілген және агрессивті радиатор торының жаңа дизайны.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66828a5fff41f10007a0391c/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Жаңа буын жарықдиодты (LED) фаралар жақсартылған жарық ағыны мен заманауи визуалды стильді қамтамасыз етеді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6682905b95b2440007d0eca5/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Премиум көрініс пен танымалдылық үшін үздіксіз жарықдиодты жолақпен біріктірілген артқы шамдардың жаңартылған дизайны.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6682905b95b2440007d0eca7/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауы бар заманауи мультимедиа жүйесі, Bluetooth арқылы бір уақытта бірнеше құрылғыны қосуға мүмкіндік береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66828a60ff41f10007a0391e/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жаңа буын материалдардан жасалған, желдетілетін және жылытылатын алдыңғы орындықтар — жайлылық пен эргономиканы арттырады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66828a5fff41f10007a0391a/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/new%20k5/drive1.jpg",
+        "caption": "2.5 л Бензин, 91–95 жанармай, CO2 – шамамен 150–170 г/км"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/new%20k5/ext1.jpg",
+        "caption": "Michelin / Hankook / Kumho"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/new%20k5/prostranstvo.jpg",
+        "caption": "Гибрид нұсқаларында – тұрақты магнитті синхронды қозғалтқыш, 132 кВт-қа дейін"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/new%20k5/tech1.jpg",
+        "caption": "0–100 км/сағ – шамамен 8.1–8.8 сек\n            Максималды жылдамдық – 210–230 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "brand": "kia",
+    "brandLabel": "Kia",
+    "model": "K8",
+    "slug": "k8",
+    "title": "Kia K8",
+    "price": 22990000,
+    "year": "2025",
+    "bodyColor": "Grey",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/653b4a92b3fb0f00073190af/1190x500/q90",
+    "equipment": "Base (3.5 GDI 8AT 2WD) / Luxe / Prestige",
+    "driveType": "Алдыңғы",
+    "transmission": "8AT",
+    "power": "290 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Kia K8-дің премиум класына сай, жаңа үлгідегі кеңейтілген және айқын хром элементтерімен ерекшеленетін радиатор торы көлікке әсерлі әрі заманауи көрініс береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/653b4a92b3fb0f00073190af/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Қосымша Matrix LED технологиясы қолданылған, заманауи және тиімді жарықтандырумен жабдықталған фаралар, түнгі қозғалысты қауіпсіз етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/653b4aa693383e00078ddc8f/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Айқын әрі үздіксіз жарықдиодты жолақпен біріктірілген артқы шамдар премиум сипат пен танымал стиль ұсынады.",
+        "img": "https://doscaraktau.kia.com.kz/upload/global/k8/GL3%2022MY%20ME%20LHD_Maindash%20%C2%A6%C2%A6%C2%A6-%C2%A6%C2%AC%C2%A6%C2%ACT%D0%9F.jpg"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto, сондай-ақ жаңартылған навигация мен бірнеше құрылғыны Bluetooth арқылы басқару мүмкіндігі бар заманауи жүйе.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/653b4ab690fe720007fcbd09/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Нағыз премиум деңгей: былғарымен қапталған, электр реттелетін, желдетілетін және жылытылатын орындықтар максималды жайлылықты қамтамасыз етеді.",
+        "img": "https://doscaraktau.kia.com.kz/upload/global/k8/GL3%2022MY%20ME%20LHD_Full%20seat%20main%20%C2%A6%C2%A6%C2%A6-%C2%A6%C2%AC%C2%A6%C2%ACT%D0%9F.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/k8/drive/1.jpg",
+        "caption": "3.5 л Бензин, 95 жанармай, CO2 – шамамен 185–200 г/км"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/k8/eks/1.jpg",
+        "caption": "MICHELIN / CONTINENTAL"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/k8/inter/1.jpg",
+        "caption": "Гибрид нұсқаларында – тұрақты магнитті синхронды қозғалтқыш, 132–150 кВт дейін"
+      },
+      {
+        "img": "https://doscaraktau.kia.com.kz/upload/global/k8/GL3%2022MY%20ME%20LHD_Full%20seat%20main%20%C2%A6%C2%A6%C2%A6-%C2%A6%C2%AC%C2%A6%C2%ACT%D0%9F.jpg",
+        "caption": "0–100 км/сағ – шамамен 6.5–7.0 сек\n            Максималды жылдамдық – 230–240 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "brand": "hyundai",
+    "brandLabel": "Hyundai",
+    "model": "Elantra",
+    "slug": "elantra",
+    "title": "Hyundai Elantra",
+    "price": 10790000,
+    "year": "2025",
+    "bodyColor": "Gray",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/651ba67c9cede8000760e80a/1190x500/q90",
+    "equipment": "Smart (1,5 MPI СVT 2 WD)",
+    "driveType": "Алдыңғы",
+    "transmission": "Вариатор",
+    "power": "115 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Hyundai Elantra-ның алмас үлгісіндегі радиатор торы көлікке спорттық және заманауи сипат береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/651ba67c9cede8000760e80a/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Қырлы дизайндағы LED фаралар түнгі уақытта сенімді жарықтандырумен қатар, көліктің батыл бейнесін қалыптастырады.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/651ba67a9cede8000760e800/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "H-тәрізді LED артқы шамдар Elantra-ның ерекше стилін және бірегейлігін айқындайды.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/651ba67c9cede8000760e808/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Заманауи мультимедиялық жүйе Apple CarPlay және Android Auto арқылы толыққанды цифрлық байланыс ұсынады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/651a986d2dd0830007e52c73/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жоғары сапалы маталардан немесе былғарыдан жасалған, жылыту функциясымен жабдықталған эргономикалық орындықтар.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/651a986c2dd0830007e52c6f/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/651a98692dd0830007e52c67/1190x500/q90",
+        "caption": "1.6 л немесе 2.0 л MPI / GDI бензин, 92–95 жанармайи\n          CO2 – шамамен 115–145 г/км"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/651ba67a9cede8000760e802/1190x500/q90",
+        "caption": "KUMHO / HANKOOK / CONTINENTAL"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/651ba67b9cede8000760e804/1190x500/q90",
+        "caption": "Гибрид нұсқасында — тұрақты магнитті синхронды қозғалтқыш \n          Стандарт нұсқасында — тек бензинді қозғалтқыш"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/651a986a2dd0830007e52c69/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 8.8–10.5 сек\n          Максималды жылдамдық – 190–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "brand": "hyundai",
+    "brandLabel": "Hyundai",
+    "model": "Santa Fe",
+    "slug": "santafe",
+    "title": "Hyundai Santa Fe",
+    "price": 19290000,
+    "year": "2025",
+    "bodyColor": "Brown",
+    "image": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/ba23bc60-4cbe-4a04-8a64-d579341c0166.jpg",
+    "equipment": "Prime (2.5 GDI 8 AT 4 WD)",
+    "driveType": "Толық",
+    "transmission": "Автоматты",
+    "power": "194 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Hyundai Santa Fe-нің батыл және заманауи радиатор торы жолда ерекше әсер қалдырады.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/ba23bc60-4cbe-4a04-8a64-d579341c0166.jpg"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Жаңа буындағы LED фаралар түнгі уақытта жоғары көріністі және стильді келбетті қамтамасыз етеді.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/40b029ae-ad83-47a4-ab9b-bf71bf49f40e.jpg"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Заманауи LED артқы шамдар SUV класына тән қуатты және сенімді көрініс береді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/660bc2c1cd63b60006ef061c/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауы бар заманауи инфо-көңіл көтеру жүйесі ұзақ сапарларда демалысты қызықты етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/660bc2c6cd63b60006ef0632/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Ventilция және жылыту жүйелерімен жабдықталған былғары орындықтар жайлылықты жаңа деңгейге көтереді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/660bc2c0cd63b60006ef061a/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/660bc2c3cd63b60006ef0626/1190x500/q90",
+        "caption": "2.5 л MPI / 2.5 л T-GDI бензин"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/660bc2c3cd63b60006ef0624/1190x500/q90",
+        "caption": "KUMHO / MICHELIN / HANKOOK"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/660bc2c2cd63b60006ef0622/1190x500/q90",
+        "caption": "Гибрид нұсқаларында — тұрақты магнитті синхронды қозғалтқыш \n            Қалған нұсқаларда — іштен жану қозғалтқышы (ICE)"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/660bc2bdcd63b60006ef060a/1190x500/q90",
+        "caption": "0–100 км/сағ – 8.5–10.1 сек \n          Максималды жылдамдық – 190–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "brand": "hyundai",
+    "brandLabel": "Hyundai",
+    "model": "Sonata",
+    "slug": "sonata",
+    "title": "Hyundai Sonata",
+    "price": 13390000,
+    "year": "2025",
+    "bodyColor": "Gray",
+    "image": "https://strg2.nm.kz/neofiles/serve-image/652e65292dd0830007e7e5f3/1190x500/q90",
+    "equipment": "Base (2.5GDI 8 AT 2 WD)",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "194 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Hyundai Sonata-ның агрессивті және талғампаз радиатор торы көлікке ерекше сипат береді.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/652e65292dd0830007e7e5f3/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Жаңа буындағы LED фаралар тиімді жарықтандыру мен заманауи дизайнды ұсынады.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/652e652c2dd0830007e7e5fb/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Үздіксіз жарық жолағымен біріктірілген артқы LED шамдар көліктің премиум келбетін айқындайды.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/652e652a2dd0830007e7e5f7/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйеОрындықтар",
+        "text": "Apple CarPlay және Android Auto мүмкіндіктері бар кеңейтілген мультимедиялық жүйе.Жоғары сапалы материалдардан жасалған, жылыту және желдету функциялары бар эргономикалық орындықтар.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/652e652c2dd0830007e7e5fd/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жоғары сапалы материалдардан жасалған, жылыту және желдету функциялары бар эргономикалық орындықтар.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/4c1f9b86-670e-4dbb-a0e6-973f73192398.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/97612a28-fcc1-43f5-8b69-c2c02ecf2ee1.jpg",
+        "caption": "2.0 л немесе 2.5 л MPI / GDI бензин"
+      },
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/2f0ce438-eceb-4d05-a764-26da162dd608.jpg",
+        "caption": "HANKOOK / KUMHO / MICHELIN"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/652e652d2dd0830007e7e5ff/1190x500/q90",
+        "caption": "Гибрид нұсқасында – тұрақты магнитті синхронды қозғалтқыш\n          Бензиндік нұсқаларда – іштен жану қозғалтқышы (ICE)"
+      },
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/0940f0b0-9623-4d17-a0de-d6e970c8772c.jpg",
+        "caption": "0–100 км/сағ – 8.0–9.6 сек \n          Максималды жылдамдық – 200–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "brand": "hyundai",
+    "brandLabel": "Hyundai",
+    "model": "Palisade",
+    "slug": "palisade",
+    "title": "Hyundai Palisade",
+    "price": 28490000,
+    "year": "2025",
+    "bodyColor": "Black",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/638f1c36a930b90007f9d0fa/1190x500/q90",
+    "equipment": "Calligraphy 8 seats",
+    "driveType": "Толық",
+    "transmission": "Автоматты",
+    "power": "249 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Hyundai Palisade-тің көлемді және мәртебелі радиатор торы көлікке күш пен сенімділік бейнесін береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/638f1c36a930b90007f9d0fa/1190x500/q90"
+      },
+      {
+        "title": "ФараларАртқы шамдарМультимедиялық жүйеОрындықтар",
+        "text": "Заманауи LED фаралар жолды тиімді жарықтандырып, Palisade-тің заманауи және әсерлі келбетін айқындайды.Тік орналасқан LED артқы шамдар мен хром элементтері Palisade-ке премиум стиль мен бірегейлік қосады.Apple CarPlay және Android Auto қолдауы бар жоғары сапалы Bose аудио жүйесімен жабдықталған мультимедиа.Көпфункционалды, жылыту және желдету жүйелері бар былғары орындықтар — бүкіл жолаушылар үшін жоғары деңгейдегі жайлылық.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/3673fb79-a47f-4266-90b6-18b486a02799.jpg"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Тік орналасқан LED артқы шамдар мен хром элементтері Palisade-ке премиум стиль мен бірегейлік қосады.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/21db3c17-2a80-4705-9cf9-ba2536e14e84.jpg"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауы бар жоғары сапалы Bose аудио жүйесімен жабдықталған мультимедиа.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/8e13b04b-f8fb-45c8-a59b-69dc22fdd035.jpg"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Көпфункционалды, жылыту және желдету жүйелері бар былғары орындықтар — бүкіл жолаушылар үшін жоғары деңгейдегі жайлылық.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/638f1c2acbfab20007e81a71/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/638f1c2ccbfab20007e81a79/1190x500/q90",
+        "caption": "2.0 л немесе 2.5 л MPI / GDI бензин"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/638f1c2bcbfab20007e81a75/1190x500/q90",
+        "caption": "HANKOOK / KUMHO / MICHELIN"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/638f1c37a930b90007f9d100/1190x500/q90",
+        "caption": "Гибрид нұсқасында – тұрақты магнитті синхронды қозғалтқыш\n          Бензиндік нұсқаларда – іштен жану қозғалтқышы (ICE)"
+      },
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/d2de5413-c8b3-4d7e-bb3e-fd29ca4da370.jpg",
+        "caption": "0–100 км/сағ – 8.0–9.6 сек \n          Максималды жылдамдық – 200–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "brand": "chevrolet",
+    "brandLabel": "Chevrolet",
+    "model": "Malibu",
+    "slug": "malibu",
+    "title": "Chevrolet Malibu",
+    "price": 12990000,
+    "year": "2025",
+    "bodyColor": "Black",
+    "image": "https://cdn.chevrolet-auto.kz/cars/photos/66753207f002b.webp",
+    "equipment": "Malibu (2.0 Turbo 6AT)",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "250 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Malibu-дың кең хромдалған радиатор торы көліктің динамикалық және іскерлік бейнесін қалыптастырады.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/66753207f002b.webp"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED технологиясымен жабдықталған жіңішке фаралар күндізгі және түнгі уақытта тамаша көріністі қамтамасыз етеді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/667531fcc0bd5.webp"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Заманауи стильдегі артқы LED шамдар көлікке премиум көрініс береді және жақсы байқалуды қамтамасыз етеді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/66753215b5c5a.webp"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауы бар MyLink мультимедиялық жүйесі, дауыспен басқару мүмкіндігімен жабдықталған.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/67694090ca095.webp"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жоғары сапалы былғарымен қапталған, жылыту және кей нұсқаларда желдету функциялары бар эргономикалық орындықтар.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/676940ed099ec.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5ea807a748e1e94090c19a59/1190x500/q90",
+        "caption": "1.5 л турбо немесе 2.0 л турбо, 95–98 жанармай, CO2 – шамамен 145–175 г/км"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5ea807a648e1e94090c19a55/1190x500/q90",
+        "caption": "MICHELIN / GOODYEAR"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/5ea807ab48e1e94090c19a6d/1190x500/q90",
+        "caption": "Іштен жанатын бензин қозғалтқыш, гибрид немесе электр нұсқасы ұсынылмайды"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/5ea807aa48e1e94090c19a65/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 8.0–9.5 секМаксималды жылдамдық – 210–230 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "brand": "chevrolet",
+    "brandLabel": "Chevrolet",
+    "model": "Onix",
+    "slug": "onix",
+    "title": "Chevrolet Onix",
+    "price": 12990000,
+    "year": "2025",
+    "bodyColor": "Grey",
+    "image": "https://cdn.chevrolet-auto.kz/cars/667954aa98dbb.webp",
+    "equipment": "Onix (1.2L 6AT)",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "90 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Onix-тің алдыңғы радиатор торы заманауи және стильді көрініс беріп, көліктің динамикасын арттырады.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/667954aa98dbb.webp"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Жарықдиодты (LED) күндізгі жүріс шамдары мен фаралар жақсы көріністі қамтамасыз етеді әрі заманауи дизайнды толықтырады.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/66795553d02c2.webp"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Стильді артқы LED шамдар көліктің айқын және заманауи келбетін қалыптастырады.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/667953a17b43a.webp"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауы бар мультимедиялық жүйе – кез келген сапарда байланыста болуға мүмкіндік береді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/664ca3929e27b.webp"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Жұмсақ матамен немесе былғарымен қапталған эргономикалық орындықтар ұзақ жолда да жайлылықты қамтамасыз етеді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664f1f5776705.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://cdn.chevrolet-auto.kz/cars/664ca392e7ab9.webp",
+        "caption": "1.2 л немесе 1.0 л турбо, 92–95 жанармай, CO2 – шамамен 115–130 г/км"
+      },
+      {
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/6679572de42b5.webp",
+        "caption": "GOODYEAR / CONTINENTAL"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/646b0c9e82f9e300075bf0b7/1190x500/q90",
+        "caption": "Іштен жанатын бензин қозғалтқыш, гибрид немесе электр нұсқалары жоқ"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/646b0ca42a11be00065d1cae/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 10.5–12.0 секМаксималды жылдамдық – 170–185 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "brand": "chevrolet",
+    "brandLabel": "Chevrolet",
+    "model": "Tracker",
+    "slug": "tracker",
+    "title": "Chevrolet Tracker",
+    "price": 12990000,
+    "year": "2025",
+    "bodyColor": "White",
+    "image": "https://cdn.chevrolet-auto.kz/cars/66792488aa0a8.webp",
+    "equipment": "Tracker (1.2 Turbo 6AT)",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "132 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Tracker-дің радиатор торы спорттық және заманауи стильмен ерекшеленіп, көлікке динамикалық бейне береді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/66792488aa0a8.webp"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED технологиясымен жабдықталған фаралар мен күндізгі жүріс шамдары көріну мен қауіпсіздікті арттырады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/613784fdf654a70006175db6/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Заманауи үлгідегі артқы шамдар Tracker-дің тартымды және премиум көрінісін толықтырады.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/6679223aa466c.webp"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto жүйелерімен толықтай үйлесімді, қолдануға жеңіл мультимедиялық кешен.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/61378506f654a70006175db8/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Эргономикалық орындықтар жоғары сапалы материалдармен қапталған және ұзақ сапарларда да жайлылықты қамтамасыз етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/6137850a1ddce60007f47584/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/613784fdf654a70006175db6/1190x500/q90",
+        "caption": "1.2 л турбобензин, 92–95 жанармай, CO2 – шамамен 125–135 г/км"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/613784fa36d73f0006c0e172/1190x500/q90",
+        "caption": "BRIDGESTONE / TOYO"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/63d37b6dfec2760007c04295/1190x500/q90",
+        "caption": "Гибрид нұсқасы жоқ. Бензинді іштен жану қозғалтқышы қолданылады"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/6137850930ba9c0006163df0/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 10.5–11 секМаксималды жылдамдық – 180–190 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "brand": "chevrolet",
+    "brandLabel": "Chevrolet",
+    "model": "Cobalt",
+    "slug": "cobalt",
+    "title": "Chevrolet Cobalt",
+    "price": 12990000,
+    "year": "2025",
+    "bodyColor": "Grey",
+    "image": "https://cdn.chevrolet-auto.kz/cars/photos/664ef107dea9c.webp",
+    "equipment": "Cobalt (1.5L 6AT)",
+    "driveType": "Алдыңғы",
+    "transmission": "Автоматты",
+    "power": "106 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Cobalt-тың қарапайым, бірақ сенімді радиатор торы көліктің жинақы және заманауи стилін көрсетеді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664ef107dea9c.webp"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Галоген фаралар түнгі уақытта жеткілікті жарықтандыруды қамтамасыз етеді және қарапайым техникалық қызмет көрсетуді қажет етеді.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664ef0aedfd51.webp"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Классикалық үлгідегі артқы шамдар көліктің практикалық сипатын толықтырады.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664ef0ff9266c.webp"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Bluetooth және USB қолдауы бар қарапайым мультимедиялық жүйе.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664ef11cb3019.webp"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Мата қапталған орындықтар ұзақ сапарлар кезінде жайлылық ұсынады, ал артқы орындықтар жүктеме көлемін кеңейту үшін бүктеледі.",
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664ef13e69cfc.webp"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/539e7d4d66726f218a0f0000/1190x500/q90",
+        "caption": "1.5 л, 92–95 жанармай, CO2 – шамамен 135–145 г/км"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/539e7d4e66726f218a150000/1190x500/q90",
+        "caption": "Barum / Nexen"
+      },
+      {
+        "img": "https://cdn.chevrolet-auto.kz/cars/photos/664ef12a85568.webp",
+        "caption": "Іштен жанатын бензин қозғалтқыш, гибрид немесе электр нұсқалары жоқ"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/539e7d4d66726f218a110000/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 12.0–13.0 секМаксималды жылдамдық – 170–175 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "brand": "chery",
+    "brandLabel": "Chery",
+    "model": "Arrizo 8",
+    "slug": "arrizo",
+    "title": "Chery Arrizo 8",
+    "price": 12990000,
+    "year": "2025",
+    "bodyColor": "Green",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/66e3e54a2497930006f8f56e/1190x500/q90",
+    "equipment": "Premium",
+    "driveType": "Алдыңғы",
+    "transmission": "Робот",
+    "power": "150 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Chery Arrizo 8-дің көлемді әрі хромдалған радиатор торы агрессивті әрі премиум сипат береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66e3e54a2497930006f8f56e/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Заманауи LED фаралар интеллектуалды жарықтандыру жүйесімен жабдықталған.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66e3e5492497930006f8f56c/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Заманауи LED фаралар интеллектуалды жарықтандыру жүйесімен жабдықталған.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66e3e54b2497930006f8f572/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto жүйелерімен үйлесімділік, дауыспен басқару функциясы бар.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66e3e54f2497930006f8f578/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Эко-былғарыдан жасалған эргономикалық орындықтар жылыту, желдету және электр реттеу функцияларымен жабдықталған.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66e3e54d2497930006f8f576/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/1efbbff9-9df2-439a-a062-0280d0a22192.jpg",
+        "caption": "1.6 л немесе 2.0 л Turbo, 95–98 жанармай, CO2 – шамамен 150–170 г/км"
+      },
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/66e3e54a2497930006f8f570/1190x500/q90",
+        "caption": "Michelin / Giti"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66e3e5532497930006f8f582/1190x500/q90",
+        "caption": "Тек іштен жанатын турбомотор нұсқаларымен ұсынылады"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/66e3e54f2497930006f8f57a/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 7.0–8.5 секМаксималды жылдамдық – 210–220 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "brand": "chery",
+    "brandLabel": "Chery",
+    "model": "Tiggo 4",
+    "slug": "tiggo4",
+    "title": "Chery Tiggo 4",
+    "price": 9490000,
+    "year": "2025",
+    "bodyColor": "White",
+    "image": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/0efd0e35-c72f-49ec-9f49-a6452080fd79.jpg",
+    "equipment": "Elite",
+    "driveType": "Алдыңғы",
+    "transmission": "Вариатор",
+    "power": "113 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Tiggo 4-тің қарапайым әрі ықшам радиатор торы көліктің қалаға бейімделген дизайнын көрсетеді.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/0efd0e35-c72f-49ec-9f49-a6452080fd79.jpg"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Галоген фаралар қарапайым әрі сенімді жарықтандыруды қамтамасыз етеді, күндізгі жүріс шамдарымен толықтырылуы мүмкін.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/6e835a9b-a89c-4647-93c5-5e85099ed995.jpg"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Классикалық стильдегі артқы шамдар көлікке үйлесімді әрі ықшам көрініс береді.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/5111841d-9fed-47db-94ab-f9fc759ea8cc.jpg"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Bluetooth және USB мүмкіндіктері бар мультимедиялық жүйе, кейбір нұсқаларда Apple CarPlay және Android Auto қолдауы бар.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/1b7c52d7-8716-4659-819f-ca71a3de29e5.jpg"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "Текстиль материалымен қапталған, қолмен реттелетін эргономикалық орындықтар.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/d123d4bc-41b4-4c27-98b2-d1fb67d6c962.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/67ac5753c7aea600075b813d/1190x500/q90",
+        "caption": "1.5 л немесе 2.0 л, 92–95 жанармай, CO2 – шамамен 140–160 г/км"
+      },
+      {
+        "img": "https://chery.kz/userdata/section/section_107/image_458/1706177490_1722759102_b.webp",
+        "caption": "Giti / Maxxis / Kumho"
+      },
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/71421bf2-17e4-4e24-be97-6557b5ec668e.jpg",
+        "caption": "Іштен жанатын қозғалтқыштар ұсынылады (гибрид емес)"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/65e81625c7f25700072b516a/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 10.5–12.0 секМаксималды жылдамдық – 170–185 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "brand": "chery",
+    "brandLabel": "Chery",
+    "model": "Tiggo 8 PRO",
+    "slug": "tiggo8",
+    "title": "Chery Tiggo 8 PRO",
+    "price": 15390000,
+    "year": "2025",
+    "bodyColor": "Black",
+    "image": "https://strg1.nm.kz/neofiles/serve-image/67ac5754c7aea600075b8143/1190x500/q90",
+    "equipment": "Prestige",
+    "driveType": "Алдыңғы",
+    "transmission": "Робот",
+    "power": "150 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Кең және хромдалған радиатор торы көлікке беделді және заманауи көрініс береді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/67ac5754c7aea600075b8143/1190x500/q90"
+      },
+      {
+        "title": "Фаралар",
+        "text": "LED технологиясымен жабдықталған алдыңғы фаралар жақсы көріну мен қауіпсіз жүргізуді қамтамасыз етеді.",
+        "img": "https://strg1.nm.kz/neofiles/serve-image/65e81624c7f25700072b5165/1190x500/q90"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Тұтас жарық жолағымен біріктірілген артқы LED шамдар көліктің заманауи стилін толықтырады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/65e81623c7f25700072b5163/1190x500/q90"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Apple CarPlay және Android Auto қолдауымен жабдықталған заманауи мультимедиялық жүйе, жоғары сапалы дыбыспен үйлеседі.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/65e81627c7f25700072b5170/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "NAPPA былғарысынан жасалған эргономикалық орындықтар жылыту және желдету функцияларымен жабдықталған, әрі 7 орынды конфигурациямен отбасылық жайлылықты ұсынады.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/65e81627c7f25700072b5172/1190x500/q90"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/67ac5753c7aea600075b813d/1190x500/q90",
+        "caption": "1.6 л немесе 2.0 л Turbo GDI, 95–98 жанармай, CO2 – шамамен 160–190 г/км"
+      },
+      {
+        "img": "https://chery.kz/userdata/section/section_107/image_458/1706177490_1722759102_b.webp",
+        "caption": "Continental / Giti / Michelin"
+      },
+      {
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/71421bf2-17e4-4e24-be97-6557b5ec668e.jpg",
+        "caption": "Іштен жанатын қозғалтқыш (гибрид нұсқалары жоқ немесе шектеулі нарықтарда ұсынылады)"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/65e81625c7f25700072b516a/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 8.9–9.5 секМаксималды жылдамдық – 190–210 км/сағ"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "brand": "chery",
+    "brandLabel": "Chery",
+    "model": "Tiggo 9",
+    "slug": "tiggo9",
+    "title": "Chery Tiggo 9",
+    "price": 19890000,
+    "year": "2025",
+    "bodyColor": "Green",
+    "image": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/e2d63e4f-c4da-437a-8b55-44128f87c28e.jpg",
+    "equipment": "Flagship",
+    "driveType": "Толық",
+    "transmission": "Автоматты",
+    "power": "194 а.к.",
+    "features": [
+      {
+        "title": "Радиатордың торы",
+        "text": "Tiggo 9 моделі айбатты хромдалған радиатор торымен ерекшеленеді, ол көлікке премиум көрініс пен қуатты стиль береді.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/e2d63e4f-c4da-437a-8b55-44128f87c28e.jpg"
+      },
+      {
+        "title": "Фаралар",
+        "text": "Толық LED адаптивті фаралар жоғары көріну мен интеллектуалды жарықтандыруды қамтамасыз етеді.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/38859657-fb04-45c2-8fc7-89a4f1fc9d46.jpg"
+      },
+      {
+        "title": "Артқы шамдар",
+        "text": "Толық енді біріктірілген артқы LED шамдар Tiggo 9-дың заманауи және технологиялық бейнесін толықтырады.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/f282732d-71aa-47da-a084-b868e2442285.jpg"
+      },
+      {
+        "title": "Мультимедиялық жүйе",
+        "text": "Жоғары өнімділікке ие мультимедиялық жүйе Apple CarPlay және Android Auto қолдауымен, сондай-ақ дауыс арқылы басқару мүмкіндігімен жабдықталған.",
+        "img": "https://strg2.nm.kz/neofiles/serve-image/67f604f79a342d000786fa12/1190x500/q90"
+      },
+      {
+        "title": "Орындықтар",
+        "text": "NAPPA былғарысынан жасалған, жылыту, желдету және массаж функциялары бар көпбағытты электр орындықтар максималды жайлылықты қамтамасыз етеді.",
+        "img": "https://ipx.mycar.kz/_/https://object.pscloud.io/prod-mycar-market/generation-simple-banners/ecfefb7a-5c61-473e-be56-2db0cbb3483f.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "img": "https://strg1.nm.kz/neofiles/serve-image/67f604fa9a342d000786fa1a/1190x500/q90",
+        "caption": "2.0 л Turbo GDI, 95–98 жанармай, CO2 – шамамен 180–200 г/км"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/67f604f99a342d000786fa18/1190x500/q90",
+        "caption": "Michelin / Giti / Goodyear"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/67f604fb9a342d000786fa1c/1190x500/q90",
+        "caption": "Іштен жанатын қозғалтқыш, кей нарықтарда mild hybrid нұсқалары болуы мүмкін"
+      },
+      {
+        "img": "https://strg2.nm.kz/neofiles/serve-image/67f604f99a342d000786fa16/1190x500/q90",
+        "caption": "0–100 км/сағ – шамамен 8.5–9.0 секМаксималды жылдамдық – 200–210 км/сағ"
+      }
+    ]
+  }
+]

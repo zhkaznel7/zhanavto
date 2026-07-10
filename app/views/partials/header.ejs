@@ -1,0 +1,22 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    <a href="/" class="brand">Zhana<span>Avto</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="/">Басты бет</a>
+      <a href="/cars">Көліктер</a>
+      <% if (typeof isAdmin !== 'undefined' && isAdmin) { %>
+        <a href="/admin">Басқару</a>
+        <form action="/logout" method="POST" class="inline-form">
+          <button type="submit" class="link-btn">Шығу</button>
+        </form>
+      <% } else { %>
+        <a href="/login">Кіру</a>
+      <% } %>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Мәзір">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>

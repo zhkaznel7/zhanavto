@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('partials/head') %></head>
+<body>
+  <%- include('partials/header') %>
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">ZHANA AVTO · 2025</p>
+      <h1>Жаңа көлігіңіз<br>осында тұр</h1>
+      <p class="lead">Toyota, Kia, Hyundai, Chery және Chevrolet маркаларының сенімді автосалоны. Несиесіз, жеңілдіктермен, кепілдікпен.</p>
+      <a href="/cars" class="btn">Каталогты қарау</a>
+    </div>
+  </section>
+
+  <div class="road-divider"></div>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Ұсынылған көліктер</h2>
+        <a href="/cars" class="muted">Барлығын көру →</a>
+      </div>
+      <div class="car-grid">
+        <% featured.forEach(car => { %>
+          <a href="/cars/<%= car.slug %>" class="car-card">
+            <div class="thumb"><img src="<%= car.image %>" alt="<%= car.title %>" loading="lazy" /></div>
+            <div class="body">
+              <span class="brand-tag"><%= car.brandLabel %></span>
+              <h3><%= car.model %></h3>
+              <div class="card-foot">
+                <div class="plate">
+                  <span class="plate-kz">KZ</span>
+                  <span class="plate-value"><%= car.price.toLocaleString('ru-RU') %> ₸</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <div class="road-divider"></div>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <div class="section-head"><h2>Сатып алу қалай жүреді</h2></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">01</div><p>Сізге қолайлы көлікті таңдаңыз</p></div>
+        <div class="step"><div class="step-num">02</div><p>Тапсырысты рәсімдеңіз</p></div>
+        <div class="step"><div class="step-num">03</div><p>Жеткізу немесе өзіңіз алып кету</p></div>
+        <div class="step"><div class="step-num">04</div><p>Ыңғайлы төлем әдісін таңдаңыз</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <div class="section-head"><h2>Сұрақтар мен ұсыныстар</h2></div>
+      <div class="faq-item">
+        <h5>Көлікті несиеге алуға бола ма?</h5>
+        <p class="muted">Жоқ, біз несие рәсімдемейміз. Бірақ бізден көлік алсаңыз, <strong>1 жылға тегін май ауыстырып береміз.</strong></p>
+      </div>
+      <div class="faq-item">
+        <h5>Досымды ертіп келсем жеңілдік бар ма?</h5>
+        <p class="muted">Иә! Досыңызды ертіп келсеңіз, <strong>қысқы шиналарды тегін береміз.</strong></p>
+      </div>
+      <div class="faq-item">
+        <h5>Көлікке кепілдік беріле ме?</h5>
+        <p class="muted">Әр көлікке <strong>6 айлық техникалық кепілдік</strong> қарастырылған.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <div class="contact-card">
+        <h2>Сұрақтарыңыз бар ма?</h2>
+        <p>Байланыс мәліметтеріңізді қалдырыңыз, менеджеріміз хабарласады.</p>
+        <form id="contactForm">
+          <div class="contact-form-row">
+            <div class="field">
+              <input type="text" id="name" name="name" placeholder="Аты-жөніңіз" />
+              <span class="field-error" id="nameError"></span>
+            </div>
+            <div class="field">
+              <input type="text" id="phone" name="phone" placeholder="Телефон нөміріңіз" />
+              <span class="field-error" id="phoneError"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn" style="margin-top:8px;">Өтінім жіберу</button>
+          <p class="form-success" id="successMessage"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <div class="section-head"><h2>Бізді табу</h2></div>
+      <div class="map-block">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d154184.17508947404!2d51.08135006811082!3d43.65975126209389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x41b4321732bc75d7%3A0x7614e1e6630a7769!2z0JDQutGC0LDRgw!5e1!3m2!1sru!2skz!4v1746871387150!5m2!1sru!2skz"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>

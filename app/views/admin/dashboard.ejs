@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('../partials/head') %></head>
+<body class="admin-shell">
+  <div class="admin-topbar">
+    <div class="wrap">
+      <span>Сәлем, <strong style="color:#fff;"><%= username %></strong></span>
+      <nav style="display:flex; gap:20px; align-items:center;">
+        <a href="/admin">Тақта</a>
+        <a href="/admin/cars">Көліктер</a>
+        <a href="/" target="_blank">Сайтты көру</a>
+        <form action="/logout" method="POST" style="display:inline;">
+          <button type="submit" class="link-btn" style="color:rgba(255,255,255,0.8);">Шығу</button>
+        </form>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section-divider">
+    <div class="wrap">
+      <h1 style="font-size:1.8rem;">Басқару тақтасы</h1>
+
+      <div class="stat-row">
+        <div class="stat-card">
+          <div class="num"><%= carCount %></div>
+          <div class="label">Каталогтағы көліктер</div>
+        </div>
+        <div class="stat-card">
+          <div class="num"><%= leads.length %></div>
+          <div class="label">Келіп түскен өтінімдер</div>
+        </div>
+      </div>
+
+      <div class="section-head"><h2>Өтінімдер</h2></div>
+      <% if (leads.length === 0) { %>
+        <div class="empty-state">Әзірге өтінім түскен жоқ. Байланыс формасы арқылы жіберілген сұраулар осында көрінеді.</div>
+      <% } else { %>
+        <table class="data-table">
+          <thead>
+            <tr><th>Аты-жөні</th><th>Телефон</th><th>Уақыты</th><th></th></tr>
+          </thead>
+          <tbody>
+            <% leads.forEach(l => { %>
+              <tr>
+                <td><%= l.name %></td>
+                <td><%= l.phone %></td>
+                <td class="muted"><%= new Date(l.createdAt).toLocaleString('kk-KZ') %></td>
+                <td class="table-actions">
+                  <form action="/admin/leads/<%= l.id %>?_method=DELETE" method="POST" onsubmit="return confirm('Өтінімді жою керек пе?')">
+                    <button type="submit" class="btn btn-outline btn-sm">Жою</button>
+                  </form>
+                </td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      <% } %>
+    </div>
+  </section>
+
+  <%- include('../partials/footer') %>
+</body>
+</html>

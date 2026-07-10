@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('../partials/head') %></head>
+<body class="admin-shell">
+  <div class="admin-topbar">
+    <div class="wrap">
+      <span>Zhana Avto — <strong style="color:#fff;">Admin</strong></span>
+      <nav style="display:flex; gap:20px; align-items:center;">
+        <a href="/admin">Тақта</a>
+        <a href="/admin/cars">Көліктер</a>
+        <a href="/" target="_blank">Сайтты көру</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section-divider">
+    <div class="wrap" style="max-width:760px;">
+      <h1 style="font-size:1.6rem;"><%= car ? 'Көлікті өзгерту' : 'Жаңа көлік қосу' %></h1>
+
+      <form
+        method="POST"
+        action="<%= car ? `/admin/cars/${car.id}?_method=PUT` : '/admin/cars' %>"
+        class="form-light"
+      >
+        <div class="form-grid" style="margin-top:20px;">
+          <div class="field">
+            <label>Марка</label>
+            <input type="text" name="brand" value="<%= car ? car.brandLabel : '' %>" placeholder="Toyota" required />
+          </div>
+          <div class="field">
+            <label>Модель</label>
+            <input type="text" name="model" value="<%= car ? car.model : '' %>" placeholder="Camry" required />
+          </div>
+          <% if (!car) { %>
+          <div class="field">
+            <label>Слаг (URL, латынша)</label>
+            <input type="text" name="slug" placeholder="camry" required />
+          </div>
+          <% } %>
+          <div class="field">
+            <label>Баға (₸)</label>
+            <input type="number" name="price" value="<%= car ? car.price : '' %>" placeholder="15000000" required />
+          </div>
+          <div class="field">
+            <label>Шығарылған жылы</label>
+            <input type="text" name="year" value="<%= car ? car.year : '' %>" placeholder="2025" />
+          </div>
+          <div class="field">
+            <label>Шанақ түсі</label>
+            <input type="text" name="bodyColor" value="<%= car ? car.bodyColor : '' %>" placeholder="Black" />
+          </div>
+          <div class="field">
+            <label>Беріліс қорабы</label>
+            <input type="text" name="transmission" value="<%= car ? car.transmission : '' %>" placeholder="8 сатылы автомат" />
+          </div>
+          <div class="field">
+            <label>Қозғалтқыш күші</label>
+            <input type="text" name="power" value="<%= car ? car.power : '' %>" placeholder="249 а.к." />
+          </div>
+          <div class="field">
+            <label>Көлік түрі</label>
+            <input type="text" name="driveType" value="<%= car ? car.driveType : '' %>" placeholder="Алдыңғы" />
+          </div>
+          <div class="field full">
+            <label>Жабдықтар</label>
+            <input type="text" name="equipment" value="<%= car ? car.equipment : '' %>" placeholder="Luxe Safety / Prestige" />
+          </div>
+          <div class="field full">
+            <label>Сурет URL</label>
+            <input type="text" name="image" value="<%= car ? car.image : '' %>" placeholder="https://..." />
+          </div>
+        </div>
+
+        <div style="margin-top:24px; display:flex; gap:12px;">
+          <button type="submit" class="btn"><%= car ? 'Сақтау' : 'Қосу' %></button>
+          <a href="/admin/cars" class="btn btn-outline">Бас тарту</a>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <%- include('../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head><%- include('partials/head') %></head>
+<body>
+  <%- include('partials/header') %>
+
+  <section class="hero" style="padding-bottom:32px;">
+    <div class="wrap">
+      <p class="eyebrow"><%= car.brandLabel %></p>
+      <div class="detail-hero">
+        <div class="thumb"><img src="<%= car.image %>" alt="<%= car.title %>" /></div>
+        <div>
+          <h1 style="font-size: clamp(1.8rem, 4vw, 2.6rem);"><%= car.model %></h1>
+          <div class="price-block">
+            <div class="plate" style="height:44px;">
+              <span class="plate-kz">KZ</span>
+              <span class="plate-value price-big"><%= car.price.toLocaleString('ru-RU') %> ₸</span>
+            </div>
+          </div>
+          <ul class="spec-list">
+            <% if (car.year) { %><li><span>Шығарылған жылы</span><span><%= car.year %></span></li><% } %>
+            <% if (car.bodyColor) { %><li><span>Шанақ түсі</span><span><%= car.bodyColor %></span></li><% } %>
+            <% if (car.transmission) { %><li><span>Беріліс қорабы</span><span><%= car.transmission %></span></li><% } %>
+            <% if (car.driveType) { %><li><span>Көлік түрі</span><span><%= car.driveType %></span></li><% } %>
+            <% if (car.power) { %><li><span>Қозғалтқыш күші</span><span><%= car.power %></span></li><% } %>
+            <% if (car.equipment) { %><li><span>Жабдықтар</span><span><%= car.equipment %></span></li><% } %>
+          </ul>
+          <a href="/#contact" class="btn" onclick="document.getElementById('contactForm')?.scrollIntoView()">Тапсырыс беру</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <% if (car.features && car.features.length) { %>
+    <div class="road-divider"></div>
+    <section class="section-divider">
+      <div class="wrap">
+        <div class="section-head"><h2>Ерекшеліктері</h2></div>
+        <div class="feature-grid">
+          <% car.features.forEach(f => { %>
+            <div class="feature-card">
+              <% if (f.img) { %><img src="<%= f.img %>" alt="<%= f.title %>" loading="lazy" /><% } %>
+              <div class="body">
+                <h5 style="margin-bottom:6px;"><%= f.title %></h5>
+                <p class="muted" style="font-size:0.9rem; margin:0;"><%= f.text %></p>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+  <% } %>
+
+  <% if (car.gallery && car.gallery.length) { %>
+    <section class="section-divider">
+      <div class="wrap">
+        <div class="section-head"><h2>Техникалық көрсеткіштер</h2></div>
+        <div class="gallery-grid">
+          <% car.gallery.forEach(g => { %>
+            <figure>
+              <img src="<%= g.img %>" alt="" loading="lazy" />
+              <% if (g.caption) { %><figcaption><%= g.caption %></figcaption><% } %>
+            </figure>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+  <% } %>
+
+  <% if (related && related.length) { %>
+    <div class="road-divider"></div>
+    <section class="section-divider">
+      <div class="wrap">
+        <div class="section-head"><h2><%= car.brandLabel %> маркасынан тағы</h2></div>
+        <div class="car-grid">
+          <% related.forEach(r => { %>
+            <a href="/cars/<%= r.slug %>" class="car-card">
+              <div class="thumb"><img src="<%= r.image %>" alt="<%= r.title %>" loading="lazy" /></div>
+              <div class="body">
+                <span class="brand-tag"><%= r.brandLabel %></span>
+                <h3><%= r.model %></h3>
+                <div class="card-foot">
+                  <div class="plate">
+                    <span class="plate-kz">KZ</span>
+                    <span class="plate-value"><%= r.price.toLocaleString('ru-RU') %> ₸</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+  <% } %>
+
+  <%- include('partials/footer') %>
+  <script src="/js/main.js"></script>
+</body>
+</html>
